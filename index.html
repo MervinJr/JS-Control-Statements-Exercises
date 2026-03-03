@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //1
+        let idEquipd = prompt("are you wearing ur id blud [Yes/No]").toLowerCase(); //sets input to lowercase then stores it in variable 'idEquipd'
+        console.log("idEquipd = " + idEquipd); //debug
+
+        //if statement
+        if (idEquipd == "yes") {
+            alert("damn bro u got ur id twin ok lets go in twin");
+        }
+
+        //2
+        let studentIs = prompt("u a learner blud [Yes/No]").toLowerCase(); //asks user for if they a learner
+        let uncIs = prompt("u over the age of unchood brotha [Yes/No]").toLowerCase(); //ask user if they unc status
+        console.log("studentIs = " + studentIs); //debug
+        console.log("uncIs = " + uncIs);
+
+        //if-else statement
+        if (studentIs == "yes" || uncIs == "yes") {
+            alert("nice one blud u get a discount twin"); //if either variables = yes
+        } else {
+            alert("no discount :joy:"); //if neither variables = yes
+        }
+
+        //3
+        let score = Number(prompt("whats ur score blud [0-100]")); //asks user for score then convert to number
+        console.log("score = " + score); //debug
+
+        //if-else-if statement
+        if (score > 100) {
+            alert("impossible...");
+        } else if (score >= 90) {
+            alert("excellent job twin");
+        } else if (score >= 75) {
+            alert("good job twin");
+        } else if (score >= 60) {
+            alert("you passed twin");
+        } else if (score >= 0) {
+            alert("its ok twin you just need to lock in twin");
+        } else {
+            alert("theres no saving you twin");
+        }
+
+        //4
+        let dataPlan = prompt("ey boi we got like 3 data plans [A, B, C]").toUpperCase(); //asks user for data plan then converts to uppercase
+        console.log("dataPlan = " + dataPlan); //debug
+
+        //switch statement
+        switch (dataPlan) {
+            case "A":
+                alert("Data Plan [A] : 1GB for 1 day(s)");
+                break;
+            case "B":
+                alert("Data Plan [B] : 5GB for 7 day(s)");
+                break;
+            case "C":
+                alert("Data Plan [C] : 10GB for 30 day(s)");
+                break;
+            default:
+                alert("what");
+        }
+
+        //5
+        let name = prompt("enter ur name blud", "John Doe").toLowerCase(); //ask user for name then lowercase
+        var vowelHowMany = 0;
+        console.log("name = " + name); //debug
+
+        //for loop (i think i was supposed to use something else but i like how for loops look so i used them)
+        for (let i = 0; i < name.length; i++) {
+            if (name[i] == "a" || name[i] == "e" || name[i] == "i" || name[i] == "o" || name[i] == "u") {
+                vowelHowMany += 1; //if letter at index i is vowel count up 1
+                console.log(vowelHowMany); //debug
+            } else {
+                console.log(vowelHowMany); //debug
+            }
+        }
+
+        alert("ur name got like " + vowelHowMany + " vowels in yoy name twin");
+
+        //6 i cant finish in time maam
+
+
+    </script>
+</body>
+</html>
